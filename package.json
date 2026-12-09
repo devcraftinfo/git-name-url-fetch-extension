@@ -1,0 +1,10 @@
+{
+  "name": "upwork-github-capture",
+  "private": true,
+  "scripts": {
+    "test": "node test/capture.test.js"
+  },
+  "devDependencies": {
+    "linkedom": "^0.18.12"
+  }
+}
